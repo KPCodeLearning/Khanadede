@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+
+
+
+        <LinearLayout
+            android:background="@drawable/box"
+            android:padding="10dp"
+            android:layout_margin="3dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="4dp"
+                android:elevation="3dp"
+                android:orientation="horizontal"
+                android:gravity="center|start">
+
+                <LinearLayout
+                    android:layout_weight="1.7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/txt_titel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center|start"
+                        android:padding="5dp"
+                        android:backgroundTint="@color/purple_500"
+                        android:background="@drawable/round_box"
+                        android:text="Its raining "
+                        android:textColor="@color/white"
+                        android:textSize="12dp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txt_descption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:gravity="start"
+                android:padding="5dp"
+                android:text="A message that is automatically sent to you to tell you there has been activity on one of your social media accounts, for example, when someone has commented on something you have written on Facebook™"
+                android:textSize="14dp" />
+            <TextView
+                android:id="@+id/txt_datetime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:padding="5dp"
+                android:singleLine="true"
+                android:text="26th sep 04:28PM"
+                android:textSize="14dp" />
+
+        </LinearLayout>
+</LinearLayout>

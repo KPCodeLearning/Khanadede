@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "1096355523225",
+    "project_id": "khanadede",
+    "storage_bucket": "khanadede.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096355523225:android:7eea795fe519a91d362608",
+        "android_client_info": {
+          "package_name": "com.khanadede"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1096355523225-t0vmfkedjdo5dar87pb2i17e4npt81h8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.khanadede",
+            "certificate_hash": "f2d4439a3905e050f982836c4bc87c3c66df02e3"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmkXh21epovHmoRkW-LUlRBkxLQ9weTh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
